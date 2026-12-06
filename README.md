@@ -32,6 +32,14 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.36 - late-alarm detection + per-device diagnostics
+- Diagnostics now has **Send to developer** and **Auto-send alarm events**: reports go to a private inbox, so every phone's real delay is visible without copying logs.
+- Alarms that fire late are logged ("scheduled 06:01, late 12m") and reported.
+- Every alarm gets a **+90s backup alarm** so a delayed first broadcast cannot silence it; a guard prevents double-ringing.
+- AlarmClock show-intent is now a real activity (some OEMs ignore a null one).
+- Direct-boot aware receivers, reschedule on time/timezone change, and expired repeating alarms are restored after reboot.
+- Local (this-phone-only) alarms are now dismissed/snoozed in the local list instead of the group list.
+
 ### v1.2.35 - repeating alarm reliability
 - Repeating alarms now reschedule (repeatDays was missing in PendingIntent extras; storage recovery was filtering expired alarms).
 - Switched to setAlarmClock for reliable firing on aggressive OEM ROMs (Infinix XOS).
