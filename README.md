@@ -32,6 +32,13 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.37 - pre-alarm guard: alarms ring even in deep sleep
+- **New pre-alarm guard service.** A small foreground service starts ~10 minutes before each alarm, keeps the CPU awake and rings at the exact alarm time by itself. Aggressive battery savers (Infinix XOS, MIUI, Realme) can no longer hold back the alarm until you touch the phone.
+- **Maximum reliability switch** in Settings starts the guard 30 minutes before each alarm instead of 10. More battery, but the hardest alarms cannot be missed.
+- Main alarm, +90s backup and guard now share one ring path with one de-duplication check, so an alarm can never ring twice.
+- Guard stops instantly on dismiss, snooze or delete.
+- New diagnostics events: `guard-start`, `guard-ring`, `guard-skip`, `pop` (alarm screen opened) and duplicate skips. `fired` events now include `doze`, `screen` and which path rang it (`guard` / `main` / `backup`), so a missed alarm can be diagnosed remotely.
+
 ### v1.2.36 - late-alarm detection + per-device diagnostics
 - Diagnostics now has **Send to developer** and **Auto-send alarm events**: reports go to a private inbox, so every phone's real delay is visible without copying logs.
 - Alarms that fire late are logged ("scheduled 06:01, late 12m") and reported.
