@@ -32,6 +32,12 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.38 - cleaner Group tab, group choice inside the dialog
+- **Home Group tab simplified.** Group chips and the selected group card are gone; the tab now lists all group alarms together with less clutter.
+- **Send alarm / Ring now** now start with a Group dropdown. Choose the group first, then pick Everyone or one member from that group.
+- Member chips and the delivery text update immediately when the group changes, so alarms still go only to the chosen person or to the whole group.
+- Group alarm cards are shorter: sender and repeat text remain, while the selected group name is no longer shown on the Home tab.
+
 ### v1.2.37 - pre-alarm guard: alarms ring even in deep sleep
 - **New pre-alarm guard service.** A small foreground service starts ~10 minutes before each alarm, keeps the CPU awake and rings at the exact alarm time by itself. Aggressive battery savers (Infinix XOS, MIUI, Realme) can no longer hold back the alarm until you touch the phone.
 - **Maximum reliability switch** in Settings starts the guard 30 minutes before each alarm instead of 10. More battery, but the hardest alarms cannot be missed.
