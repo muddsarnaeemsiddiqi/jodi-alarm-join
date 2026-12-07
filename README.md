@@ -32,6 +32,11 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.39 - choose Local or Group from +, also-ring status
+- The main **+** button now opens a chooser: **Local alarm** or **Group alarm**. Local opens the local composer; Group opens the group/member picker. If no group exists, Group is disabled with a short hint.
+- Sent group alarm cards now show whether **Also ring on my phone** was on: green **Also rings on this phone**, or grey **Rings on their phones only**.
+- This keeps the cleaner v1.2.38 Group tab and the group dropdown inside Send alarm / Ring now.
+
 ### v1.2.38 - cleaner Group tab, group choice inside the dialog
 - **Home Group tab simplified.** Group chips and the selected group card are gone; the tab now lists all group alarms together with less clutter.
 - **Send alarm / Ring now** now start with a Group dropdown. Choose the group first, then pick Everyone or one member from that group.
