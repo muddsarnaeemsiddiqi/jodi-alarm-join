@@ -32,6 +32,12 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.40 - repeat options for group alarms
+- **Group alarms can repeat.** The group composer now has the same **Repeat** picker as local alarms: Once, Daily, Weekdays, Weekends, or any custom set of days.
+- The chosen repeat days travel with the alarm to every phone in the group, so each phone schedules the next matching day and keeps repeating.
+- Received group alarms show the repeat label on their card, and editing a group alarm also lets you change its repeat on this phone.
+- A one-off group alarm still works exactly as before.
+
 ### v1.2.39 - choose Local or Group from +, also-ring status
 - The main **+** button now opens a chooser: **Local alarm** or **Group alarm**. Local opens the local composer; Group opens the group/member picker. If no group exists, Group is disabled with a short hint.
 - Sent group alarm cards now show whether **Also ring on my phone** was on: green **Also rings on this phone**, or grey **Rings on their phones only**.
