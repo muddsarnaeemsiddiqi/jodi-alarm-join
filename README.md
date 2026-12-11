@@ -32,6 +32,11 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.41 - dismissing a repeating alarm keeps it
+- **Fixed: dismissing a repeating alarm deleted it.** The alarm now stays in the list and rings again on the next selected day, for both local and group alarms.
+- Snoozing a repeating alarm now rings one temporary snooze copy and keeps the original daily/weekly schedule at its original time.
+- One-off alarms still disappear after they ring and are dismissed.
+
 ### v1.2.40 - repeat options for group alarms
 - **Group alarms can repeat.** The group composer now has the same **Repeat** picker as local alarms: Once, Daily, Weekdays, Weekends, or any custom set of days.
 - The chosen repeat days travel with the alarm to every phone in the group, so each phone schedules the next matching day and keeps repeating.
