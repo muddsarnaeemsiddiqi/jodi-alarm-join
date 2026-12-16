@@ -32,6 +32,12 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.42 - optional PIN protection for alarms
+- **Optional dismiss PIN** for local and group alarms. Set a custom PIN when creating or editing an alarm.
+- When the alarm rings, the PIN field appears on the alarm screen. **Dismiss** works only when the entered PIN matches. Snooze still works normally.
+- For group alarms, the PIN is sent with the alarm so the ringing phone asks for the same PIN.
+- Alarm cards show a small **PIN protected** label when a PIN is set.
+
 ### v1.2.41 - dismissing a repeating alarm keeps it
 - **Fixed: dismissing a repeating alarm deleted it.** The alarm now stays in the list and rings again on the next selected day, for both local and group alarms.
 - Snoozing a repeating alarm now rings one temporary snooze copy and keeps the original daily/weekly schedule at its original time.
