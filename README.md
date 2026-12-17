@@ -32,6 +32,12 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 ## Releases & changelog
 
+### v1.2.43 - PIN prompt fix
+- Fixed a bug where a PIN-protected alarm rang but dismissed normally, without asking for the PIN.
+- The PIN is now carried through the alarm schedule, pre-alarm guard and ring path, so the alarm screen asks for it.
+- Notification swipe/tap now opens the PIN screen for protected alarms. The notification Dismiss button is hidden for them, so it cannot be used to skip the PIN.
+- Older already-scheduled alarms also recover their PIN from stored alarm data.
+
 ### v1.2.42 - optional PIN protection for alarms
 - **Optional dismiss PIN** for local and group alarms. Set a custom PIN when creating or editing an alarm.
 - When the alarm rings, the PIN field appears on the alarm screen. **Dismiss** works only when the entered PIN matches. Snooze still works normally.
