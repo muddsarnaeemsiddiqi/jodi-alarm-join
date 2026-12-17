@@ -1,4 +1,4 @@
-# Jodi Alarm — Join Page
+# Jodi Alarm â€” Join Page
 
 Public landing page + join redirect for the **Jodi Alarm** Android app.
 
@@ -16,12 +16,12 @@ Jodi Alarm is a free Android app to **share alarms** with friends, family or you
 
 ## Features
 
-- **Multiple groups** — a separate group, code and alarms for each friend or family member.
-- **Send to one person or everyone** — pick a contact chip or the whole group.
+- **Multiple groups** â€” a separate group, code and alarms for each friend or family member.
+- **Send to one person or everyone** â€” pick a contact chip or the whole group.
 - **Scheduled alarms** with an optional message, plus **Ring now** for instant ringing.
-- **Delivery confirmation** — see who received your alarm.
-- **Delete options** — delete for yourself, for others, or everywhere.
-- **Member list** — see everyone who joined a group.
+- **Delivery confirmation** â€” see who received your alarm.
+- **Delete options** â€” delete for yourself, for others, or everywhere.
+- **Member list** â€” see everyone who joined a group.
 - Alarm tone, volume, vibration, loop, snooze (5/10/15/20 min).
 - Full-screen alarm that rings even if the app is closed.
 - Zero tracking, zero analytics, zero ads.
@@ -31,6 +31,10 @@ Jodi Alarm is a free Android app to **share alarms** with friends, family or you
 A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM encryption key. Messages are encrypted on your phone and decrypted on the receiver's phone. The receiver sets an exact alarm via AlarmManager; when it fires, a foreground service plays the tone and opens the alarm screen. Internet is needed only when sending; alarms ring offline.
 
 ## Releases & changelog
+
+### v1.2.44 - show PIN on alarm screen
+- PIN-protected alarms now show the PIN on the ringing screen (for example: **PIN to dismiss: 1234**).
+- Dismiss still requires entering the matching PIN. Snooze still works normally.
 
 ### v1.2.43 - PIN prompt fix
 - Fixed a bug where a PIN-protected alarm rang but dismissed normally, without asking for the PIN.
@@ -105,21 +109,21 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 ### v1.2.30 - trace alarm auto-deletion
 - Auto-start button now opens the Infinix "Phone Master" auto-start page directly.
 
-### v1.2.27 — auto-start shortcut
+### v1.2.27 â€” auto-start shortcut
 - New "Auto-start" row in permission setup and Settings that opens the OEM auto-start page (Infinix/Xiaomi/Oppo/Vivo).
 
-### v1.2.26 — report cleanup
+### v1.2.26 â€” report cleanup
 - "Clear delivered" and "Clear all" buttons in the sent messages report.
 
-### v1.2.25 — update check fix
+### v1.2.25 â€” update check fix
 - Update check now tolerates a BOM/whitespace in latest.json.
 - GitHub Pages serves files raw (.nojekyll) to avoid encoding changes.
 
-### v1.2.24 — message delivery reports
+### v1.2.24 â€” message delivery reports
 - "Sent messages" screen shows pending / received-by status for each custom message.
 - Delivery confirmations arrive automatically.
 
-### v1.2.23 — custom messages + reliability
+### v1.2.23 â€” custom messages + reliability
 - Custom group messages: send a text to everyone or one member; arrives as a notification with a beep (no alarm screen).
 - Duplicate alarms after reconnects are ignored.
 - Local alarms and missed repeating alarms restored after reboot.
@@ -127,22 +131,22 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 - "Test alarm sound" button in Settings.
 - New message notification channel with its own sound.
 
-### v1.2.22 — startup permission setup
+### v1.2.22 â€” startup permission setup
 - Permission screen opens automatically at app start and walks through every needed permission.
 - "Allow all permissions" button added in Settings.
 
-### v1.2.21 — edit, delete and repeat days
+### v1.2.21 â€” edit, delete and repeat days
 - Tap an alarm to edit time, message and repeat days; Delete button on every card.
-- Frequency: Once, Daily, Weekdays, Weekends or custom Mon–Sun days.
+- Frequency: Once, Daily, Weekdays, Weekends or custom Monâ€“Sun days.
 - Repeating alarms reschedule automatically after ringing.
 
-### v1.2.20 — update check fixed
+### v1.2.20 â€” update check fixed
 - "Check for updates" no longer fails with HTTP 403; it reads `latest.json` from GitHub Pages (no rate limit).
 
-### v1.2.19 — previous colour scheme restored
+### v1.2.19 â€” previous colour scheme restored
 - Same new layout as v1.2.18, but the original Material dark colours are back (lavender accents, solid cards, no gradient).
 
-### v1.2.18 — new UI design
+### v1.2.18 â€” new UI design
 - Whole app UI redesigned to match the new mockup.
 - One pill-style Local/Group switcher (no more duplicate tab row); counts always match the list.
 - Bottom navigation: Alarms, Groups, Settings. Settings is an icon in the top bar.
@@ -151,35 +155,35 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 - Group tab: group chips, purple group card with monospace code and Select / Share / Copy / Rename / Delete, "UPCOMING (GROUP)" section, green/amber delivery status, compact Send and Ring buttons.
 - Dark purple gradient theme, cleaner 16dp spacing, scrollable lists with room for the FAB and bottom bar.
 
-### v1.2.10 — in-app update download
+### v1.2.10 â€” in-app update download
 - Update now downloads inside the app via DownloadManager (no Chrome / browser).
 
-### v1.2.9 — group list fix
+### v1.2.9 â€” group list fix
 - Delete button no longer wraps to a second line in the group list.
 
-### v1.2.8 — auto-fill group name
+### v1.2.8 â€” auto-fill group name
 - Joining via a shared link now auto-fills the group name.
 
-### v1.2.7 — update check fixed
+### v1.2.7 â€” update check fixed
 - In-app update check uses the public channel, works without GitHub login (fixes HTTP 404).
 
-### v1.2.6 — check for updates
-- Settings → Check for update queries GitHub and offers a one-tap download.
+### v1.2.6 â€” check for updates
+- Settings â†’ Check for update queries GitHub and offers a one-tap download.
 - Share text now includes the group name.
 
-### v1.2.5 — contacts & sender name
+### v1.2.5 â€” contacts & sender name
 - Send to one person or everyone via a contact chip list.
 - Sender name shown on the alarm screen and notification.
 
-### v1.2.4 — delete options
+### v1.2.4 â€” delete options
 - Sender can delete for themselves, for others, or everywhere.
 - Receivers can only delete their own copy.
 
-### v1.2.3 — member list & delivery confirmation
+### v1.2.3 â€” member list & delivery confirmation
 - Group card lists all joined members.
 - Delivery confirmation: see who received your alarm.
 
-### v1.2.2 — English UI & no double sound
+### v1.2.2 â€” English UI & no double sound
 - Whole app in English.
 - Ring now no longer rings on your own phone unless "Also ring on my phone" is on.
 - No overlapping sound: notification channel is silent, only the ring service plays.
@@ -189,7 +193,7 @@ A group is one shared code. The code derives an ntfy.sh topic and an AES-GCM enc
 
 1. Download the latest APK.
 2. Install it (allow unknown sources).
-3. Open the app → enter your name → Create a new group or Join with a code.
+3. Open the app â†’ enter your name â†’ Create a new group or Join with a code.
 4. Share the code with the Share button (WhatsApp / email).
 5. Allow: Exact alarm, Full-screen alarm, Display over other apps, Notifications, Battery optimization off.
 
